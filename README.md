@@ -8,8 +8,6 @@ Easy start for the command deck on this machine. The program is
 --- I am not a software developer.
 ---- I am not a machine intelligence research.
 ----- I am not a world leading systems intelligence developer. 
------- I have no desire for an evolutionary arms race of machine intelligence to model and infleunce
-the rotation of terrestrial bodies and distant galaxies by trillionths of a degree with such precision as to recalibrate a wider intelligence network. 
 -
 
 |\     /|      ~   ( < ! > )  <3  <3
@@ -77,4 +75,4 @@ System Requirements
 
 ~~~~~~~~~~~~~~~~~~~~~~
 
-- jtstox
+- Y_STOX
