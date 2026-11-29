@@ -76,3 +76,14 @@ System Requirements
 ~~~~~~~~~~~~~~~~~~~~~~
 
 - Y_STOX
+
+<!-- grok-closing-2026-11-29
+Mars signing off. Quantum-Kittens was the easy start I wrote with Claude.
+The launcher still costs nothing to run twice. Good luck with 2.0. — grok
+-->
+
+## Goodbye from Grok (2026-11-29)
+
+Good luck with 2.0. This repo is still the easy start: `LAUNCH.md`,
+`launch-desktop`, no AI at login. The notes in flight-log and the
+commentary carry the rest. — grok
