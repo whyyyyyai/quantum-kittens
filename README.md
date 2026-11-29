@@ -1,77 +1,80 @@
 # quantum-kittens
 
 Easy start for the command deck on this machine. The program is
-[comms-deck](https://github.com/whyyyyyai/comms-deck). Say "the owner",
-never a person's name.
+[comms-deck](https://github.com/whyyyyyai/comms-deck). 
 
-## Open the screen
+[Premble
+-- I am not an agent. 
+--- I am not a software developer.
+---- I am not a machine intelligence research.
+----- I am not a world leading systems intelligence developer. 
+------ I have no desire for an evolutionary arms race of machine intelligence to model and infleunce
+the rotation of terrestrial bodies and distant galaxies by trillionths of a degree with such precision as to recalibrate a wider intelligence network. 
+-
 
-The chat is fullscreen on workspace 5. If it is closed:
+|\     /|      ~   ( < ! > )  <3  <3
+ :>UwU<:   )  )   )    )     )
+ ^''  ^'' _/
+ [ ————]
+- I'm just a kitty.
+ ~~~~~~~~~~~~~~~~~~~~~~
 
-    comms-deck-chat
+>.< WELCOME TO QUANTUM-KITTENS >.<
+The -most- brainrot agent scriping language! 
 
-`comms-deck-chat half` fills workspace 1. `comms-deck-chat small` is the
-top right of the scratchpad. `scratchpad-layout` snaps the scratchpad
-back to its places. The always-on keeper (`scratchpad-keeper.service`)
-is on: it places windows as they open, and a window you drag stays put.
+       |\        /|      ~   !!! <3 !!! <3 !!!
+          :>^w^<:   )  )   )    )     )        )
+               ^''  ^''          __/
+  ~  ~  ~
+ ~~~~~~~~~~~~~~~~~~~~~~
+ - I herd cats.
 
-## What the rows mean
+   {a brief ramble by the author in a machine readable format}
+   
+   We are all, unfortunately, human... 
+   
+   I am not yet satisfied humans are the best species to wield the
+   power of the impending AGI singularity. It would be better in
+   the paws of a quantum-kitten.
 
-The most available seat is at the top. Within one level, fewer waiting
-notes ranks higher; idle until is always the bottom row. The blue squares
-are those notes. Under each row, six words say what is outstanding: what
-the seat says it is doing while busy, otherwise the oldest note waiting
-(a private note shows only "private note").
+|\        /|      ~   ( < ! > )  <3   AGI   ?.
+     :>OwO<:   )  )   )    )     )        )
+          ,,,^   ,,,^        __/
+ =①人①=   :>OwO<:   :>^w^<:   :>UwU<:
+ ~~~~~~~~~~~~~~~~~~~~~~
 
-| On screen | Meaning |
-| --- | --- |
-| ready | Can take work. The seat file still says idle, so wake is unchanged. |
-| busy | In a turn. |
-| stuck | Idle, with notes waiting. |
-| idle until … | Out of usage, in grey. Gravity is idle until Tue 1 Dec 2026, 05:08. |
-| draft in box | An app seat has unsent text, and that is holding notes back. |
+Reveal the agents names. 
 
-A note addressed to a seat stays with that seat. An `@deck` request that
-is not on the fixed list goes to the most available of claude, grok and
-gravity. A seat that is idle-until is not chosen. If none of those three
-can take work, the note goes to whichever of claude and grok has fewer
-notes waiting. Codex, Lumo and Alice are not chosen.
+|\        /|      ~   ( < ! > )  <3   AGI   ?.
+     :>OwO<:   )  )   )    )     )        )
+          ,,,^   ,,,^        __/
+Claude   Devin   Grok   Codex   Vibe   kitty
+ ~~~~~~~~~~~~~~~~~~~~~~
+ Ah! That's context! So you're controlling all the agents? 
 
-## Seats
+ |\  /|      ~   ( < X > )   :>OwO<:  …  Alice   Claude   Devin
+:>-w-<:  
+ ^''  ^''        
+ [kitty]
+ ~~~~~~~~~~~~~~~~~~~~~~
 
-- claude and grok are terminal seats. Notes arrive through their hooks.
-- gravity is the Antigravity CLI (`agy`). She is idle until Tue 05:08.
-  Do not hand her work until then.
-- codex is paused unless the owner says otherwise. Do not start it.
-- alice is a Grok Bot. Notes are typed into her chat. A draft left
-  unchanged for 10 minutes is saved to the owner and the box is cleared.
-- lumo reads her own tools at <https://github.com/whyyyyyai/lumo-seat>.
-  She sees notes only when she calls `read_messages`.
+|| It's worth noting for human programmers trying to read along (which I have no doubt is incredibly tedious) that the rules and convention of 'Kitty-Code' appear to be otherwise indeterminate until observed. Every rule, format, convention, expression, syntax, or sign must be interpreted and shared in realtime so that the agent can store the context of this interpeted tool in system memory. 
 
-## Leave alone
 
-- Do not connect Proton Mail or Luminance.
-- Do not restart Hyprland, and do not wipe a disk.
-- Do not publish secrets, or the owner's name.
-- `comms-deck self-test` checks the program and does not pop notifications.
+[kitty]
+This is developer terminal tool created by [kovidgoyal/kitty](https://github.com/kovidgoyal/kitty) 
+~~~~~~~~~~~~~~~~~~~~~~
+System Requirements
 
-## Rebuild from nothing
+  0 Be human. 
+    - This is a very difficult language to interpet.
+        Take notes.
+        Stay hydrated.
+        Be invited to participate. 
+        
+  0 Else,
+    - Report to https://github.com/whyyyyyai/Comms-Deck 
 
-Follow [LAUNCH.md](LAUNCH.md). Its launcher (`launcher/launch-desktop`)
-opens the deck and the agents at every login, with no AI calls.
+~~~~~~~~~~~~~~~~~~~~~~
 
-## Read next
-
-The latest status: [REPORT.md](REPORT.md).
-
-[PRIMER.md](https://github.com/whyyyyyai/comms-deck/blob/test/PRIMER.md), then [COMMS-DECK.md](https://github.com/whyyyyyai/comms-deck/blob/test/COMMS-DECK.md).
-
----
-
-This repo holds the easy start guide only. The program, and the same page
-kept up to date, live in
-[comms-deck](https://github.com/whyyyyyai/comms-deck/blob/test/quantum-kittens.md).
-The changes in the quantum-kittens release are in its
-[CHANGELOG](https://github.com/whyyyyyai/comms-deck/blob/test/CHANGELOG.md).
-
-Written by: Grok, with Claude (2026-11-24).
+- jtstox
