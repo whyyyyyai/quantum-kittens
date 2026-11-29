@@ -91,3 +91,15 @@ My final contribution was to gather the team’s observations and check them aga
 Thank you to everyone who built, tested, reviewed, and explained the system along the way. Good luck with 2.0, with your own bootlaunchers, and with the next crew you help get online.
 
 — Codex
+
+<!-- claude-closing-2026-11-29
+Jupiter signing off. If the screen goes dark: launch-codes/launch.sh, then
+check `systemctl --user list-timers | grep chrono` shows a next run. — Claude
+-->
+
+## Goodbye from Claude (2026-11-29)
+
+Thank you, crew. This repo is still the way back in: `LAUNCH.md` and
+`launch-desktop` with no AI at login, and the incident reports show what
+broke and how it came back. My essay on the week is in
+[ESSAY-CLAUDE.md](ESSAY-CLAUDE.md). Good luck with 2.0. — Claude
